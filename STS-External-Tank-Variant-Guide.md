@@ -25,10 +25,12 @@
 One discrepancy that can be clearly noticed by looking at pictures of different of shuttle launches is how the ET SOFI coloring can vary significantly in color across different shuttle launches. Some ETs have a very dark, almost red shade of SOFI, and others have a lighter, almost yellowish shade of orange SOFI. The explanation for this color variance is that SOFI darkens in color as it ages, so more recently applied SOFI will appear to be a light orange in its freshest state, and a very dark reddish orange if its left outside and exposed to the Sun and the elements for too long. Across all STS launches, most ETs gravitate toward being more reddish, but it does appear that as the STS program progressed, more and more ETs appeared to have lighter SOFI. This is because as the STS program developed manufacturing improvements led to faster turn-around times, less delays, and quicker fabrication. ORANGES tries to capture this color variance by having two different orange SOFI variants, a default more typical weathered SOFI, and a fresher light-orange SOFI more typical of later shuttle flights.
 
 ### Fresher SOFI
-(text)
+(image)
+This is an example of a typical ET later in the STS program, with lighter, fresher SOFI and later STS greebling.
 
 ### Weathered SOFI
-(text)
+(image)
+This is an example of a typical ET more earlier in the STS program, with darker, more weathered SOFI and early STS greebling.
 
 ## Fictional Variant
 (text)
