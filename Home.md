@@ -8,7 +8,7 @@ Additionally, this wiki is made by the makers of ORANGES, so please do not ask q
 
 (image)
 
-## History of the Space Shuttle and SDLV
+### History of the Space Shuttle and SDLV
 
 Even before astronauts walked on the moon, NASA was already thinking of how they would move forward post-Apollo. One potential path forward was to design a spacecraft capable of "shuttling" crew, space station parts, and cargo from Earth to orbit, while also being able to be recovered and reused. A vehicle that could be rapidly turned around for future flights was a departure from the previous designs of Mercury, Gemini, and Apollo, expensive capsules that could be used only once, requiring the fabrication of an entirely new spacecraft for each subsequent mission. At its inception, the idea of a reusable shuttle had the potential to be a massive cost-saver by eliminating the need to build a new spacecraft for each trip to space.
 
