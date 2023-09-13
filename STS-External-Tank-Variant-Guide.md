@@ -9,19 +9,23 @@ STS-1 and STS-2 were the first two flights of the Space Shuttle program, and the
 
 ### STS-3 (1982)
 (image)
-STS-3, the third shuttle flight, was the first orange shuttle ET, with none of the white paint of its predecessors. This ET had a fully orange tank with a fully-orange raceway, fully orange decoupler, and a white nose cone and cable tray.  
+STS-3, the third shuttle flight, was the first orange shuttle ET, with none of the white paint of its predecessors. This ET had a fully orange tank with a fully-orange raceway, fully orange decoupler, and a white nose cone and cable tray. Unlike most ET variants, STS-3 did not use a cork-based SLA, giving it a fully orange appearance. 
 
 ### STS-4 - STS-7 (1981-1982)
-(text)
+(image)
+STS-4 through STS-7 used an ET design similar to STS-3, except it had its LH2 pipe painted white. This ET had a fully orange tank with a white raceway, fully orange decoupler, and a white nose cone and cable tray. Like STS-3, this ET did not use a cork-based SLA, giving it a fully orange appearance. 
 
 ### STS-6 - STS-89 (1983-1998)
-(text)
+(image)
+STS-6 (Yes, STS-6 came after STS-7. Shuttle mission naming conventions are confusing) marked the first use of a cork-based SLA, leading it to have cream-colored insulation accenting the primary orange-colored SOFI. This was the first "normal looking" ET, and from this point on most variations to the appearance of the ET were minor. The only deviations from the default ORANGES ET is that during this period many of the non-SOFI details were painted orange (like the nose cone, the cable tray, and the non-SOFI part of the decoupler). 
 
-### STS-90 - STS-114 (1983-2005)
-(text)
+### STS-90 - STS-114 (1998-2005)
+(image)
+At roughly the halfway point in the STS program, a further change was made to the ET that changed its aesthetic. During this period, many of the non-SOFI details of the ET were no longer painted orange, leading to a black nose cone and dark brown metal for the cable tray and decoupler. This is the default variant of the ORANGES ET. 
 
 ### STS-121 - STS-135 (2006-2011)
-(text)
+(image)
+One of the decisions made not long after the shuttle's return to flight after the Columbia Disaster was to remove the Protuberance Air Load (PAL) ramps from the ET, which is the only difference between this ET and the previous one. This was done as engineers were concerned that the PAL ramps could be a source of falling foam debris that could damage the shuttle, as the Columbia Disaster was caused by a large piece of foam falling from the shuttle bipod striking Shuttle Columbia. The PAL ramp was designed to decrease the aerodynamic load on the cable tray of the ET around its intertank, but engineers determined it was not necessary and was removed after 2006.
 
 ## Foam Aging
 One discrepancy that can be clearly noticed by looking at pictures of different of shuttle launches is how the ET SOFI coloring can vary significantly in color across different shuttle launches. Some ETs have a very dark, almost red shade of SOFI, and others have a lighter, almost yellowish shade of orange SOFI. The explanation for this color variance is that SOFI darkens in color as it ages, so more recently applied SOFI will appear to be a light orange in its freshest state, and a very dark reddish orange if its left outside and exposed to the Sun and the elements for too long. Across all STS launches, most ETs gravitate toward being more reddish, but it does appear that as the STS program progressed, more and more ETs appeared to have lighter SOFI. This is because as the STS program developed manufacturing improvements led to faster turn-around times, less delays, and quicker fabrication. ORANGES tries to capture this color variance by having two different orange SOFI variants, a default more typical weathered SOFI, and a fresher light-orange SOFI more typical of later shuttle flights.
@@ -34,11 +38,11 @@ This is an example of a typical ET later in the STS program, with lighter, fresh
 (image)
 This is an example of a typical ET more earlier in the STS program, with darker, more weathered SOFI and early STS greebling.
 
-## Fictional Variant
-(text)
-
+## Fictional Variants
 ### White SOFI
-(text)
+(image)
+While never flown, a fully white ET could have been possible using more modern methods to coat the SOFI white. Following the Columbia Disaster, one proposal to mitigate the chance of pieces of foam falling off of the ET and striking the shuttle would have been apply a white paint coating intended to act as a sealant that holds the SOFI foam together more effectively. While adding weight, this would have also reduced cryogenic propellant boiloff. While the ET never flew like this, this might have been what the ET could have looked like post-Columbia if engineers had gone down this route.
 
 ### Blue SOFI
-(text)
+(image)
+A blue-painted ET inspired by the livery of the Delta 2 and 3 rockets which used a unique-looking blue primer. This paint variant was never flown or officially proposed in any capacity.
