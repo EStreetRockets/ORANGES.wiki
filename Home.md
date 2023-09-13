@@ -19,3 +19,21 @@ At the beginning of the program, STS was intended to ensure that America maintai
 After the Columbia Disaster, the rationale behind SDLVs changed. While many previous proposals like Shuttle-C or NLS were designed to be cargo launch vehicles that could exist concurrently with STS as an alternate way to launch cargo, the Columbia Disaster made it clear STS' days were numbered, and a launch vehicle/crewed system needed to be designed to replace STS entirely. This also presented an opportunity to NASA to design SDLV that could go beyond STS' capability, and take astronauts back to the Moon and maybe even Mars. This led to many different proposals like Constellation (Ares) and DIRECT (Jupiter), along with the Orion capsule. Soon, Constellation was cancelled due to its extensive, rapidly growing budget, and was eventually replaced with the Space Launch System (SLS) rocket intended to launch Orion. This became the basis for the Artemis program, which is using SLS and Orion to bring humanity back to the Moon.
 
 While STS and SDLV are frequently (and justifiably) criticized for many regards, particularly their cost and the political reasons behind their origins, both STS and its derivatives have still provided vast benefits to the space program and humanity. STS allowed NASA to keep a human presence in space for decades, even after the abrupt end of the Apollo program and a vastly reduced budget. STS also allowed for invaluable research to be continually conducted, from either the shuttle itself or from the International Space Station, which owes its existence to STS. This research has led to breakthroughs in technological development, medical science, climate science, and the overall benefit of humankind. The development and research that went into the proposals of SDLVs have been beneficial as well. While most of the SDLV proposed never ended up flying, these proposals built on one another to eventually become the basis of SLS, the rocket that will support humanity's return to the Moon. STS and studies on SDLV have also provided invaluable data and experience that has been a foundation for future reusable spacecraft. 
+
+(image)
+
+### About the Mod
+(text)
+
+### A Note on Rocket Names
+(text)
+
+## Space Transportation System (Shuttle)
+
+## Early Shuttle-Derived Launch Vehicles
+
+## Later Shuttle-Derived Launch Vehicles
+
+## Modern Shuttle-Derived Launch Vehicles
+
+## Upper Stages & Crew Modules
