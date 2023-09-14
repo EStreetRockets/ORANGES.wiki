@@ -11,13 +11,13 @@ STS-1 and STS-2 were the first two flights of the Space Shuttle program, and the
 (image)
 STS-3, the third shuttle flight, was the first orange shuttle ET, with none of the white paint of its predecessors. This ET had a fully orange tank with a fully-orange raceway, fully orange decoupler, and a white nose cone and cable tray. Unlike most ET variants, STS-3 did not use a cork-based SLA, giving it a fully orange appearance. 
 
-### STS-4 - STS-7 (1981-1982)
+### STS-4, STS-5, STS-7 (1981-1982)
 (image)
 STS-4 through STS-7 used an ET design similar to STS-3, except it had its LH2 pipe painted white. This ET had a fully orange tank with a white raceway, fully orange decoupler, and a white nose cone and cable tray. Like STS-3, this ET did not use a cork-based SLA, giving it a fully orange appearance. 
 
-### STS-6 - STS-89 (1983-1998)
+### STS-6, STS-8 - STS-89 (1983-1998)
 (image)
-STS-6 (Yes, STS-6 came after STS-7. Shuttle mission naming conventions are confusing) marked the first use of a cork-based SLA, leading it to have cream-colored insulation accenting the primary orange-colored SOFI. This was the first "normal looking" ET, and from this point on most variations to the appearance of the ET were minor. The only deviations from the default ORANGES ET is that during this period many of the non-SOFI details were painted orange (like the nose cone, the cable tray, and the non-SOFI part of the decoupler). 
+STS-6 marked the first use of a cork-based SLA, leading it to have cream-colored insulation accenting the primary orange-colored SOFI. This was the first "normal looking" ET, and from this point on most variations to the appearance of the ET were minor. The only deviations from the default ORANGES ET is that during this period many of the non-SOFI details were painted orange (like the nose cone, the cable tray, and the non-SOFI part of the decoupler). 
 
 ### STS-90 - STS-114 (1998-2005)
 (image)
@@ -52,6 +52,14 @@ Over the course of the STS program, engineers were able to perfect the design of
 ### Standard Weight Tank
 The original STS External Tank was known as the Standard Weight Tank (SWT) and was made of a high-strength aluminum-copper alloy (Aluminum 2219). This ET weighed 35 tons without propellant.
  ### Lightweight Tank
-Engineers realized that increased performance was required for the Space Shuttle to launch the Galileo probe to begin its journey to Jupiter, and therefore mass reduction was required. By removing the anti-geyser line, eliminating portions of stringers, using an alternative milling process, and a few other minor structural changes, over 5 tons of dry mass was able to be eliminated from the ET's mass. This was the largest mass reduction in the ET's design throughout the STS program. This ET design was known as the Lightweight Tank (LWT) and it was used beginning with STS-6 (1983) for every STS mission up until STS-90 (1998).
+Engineers realized that increased performance was required for the Space Shuttle to launch the Galileo probe to begin its journey to Jupiter, and therefore mass reduction was required. By removing the anti-geyser line, eliminating portions of stringers, using an alternative milling process, and a few other minor structural changes, over 5 tons of dry mass was able to be eliminated from the ET's mass. This was the largest mass reduction in the ET's design throughout the STS program. This ET design was known as the Lightweight Tank (LWT) and it was used beginning with STS-6 (1983) for every STS mission consecutively up until STS-90 (1998).
 ### Super Lightweight Tank
-An additional performance increase was required to meet mission demands for assembling the International Space Station. This led to the development of the last iteration of the ET, the Super Lightweight Tank (SLWT). Approximately 3.5 tons was able to be eliminated from the ET with SLWT's design by utilizing a lighter aluminum-lithium alloy (Aluminum 2195) and by using friction stir welding in the manufacturing process. The SLWT was used on every STS mission starting with STS-91 (1998) all the way until the final shuttle flight of STS-135 (2011), with the exceptions of STS-99 (2000) and STS-107 (2003) which both used the LWT ET.
+An additional performance increase was required to meet mission demands for assembling the International Space Station. This led to the development of the last iteration of the ET, the Super Lightweight Tank (SLWT). Approximately 3.5 tons was able to be eliminated from the LWT ET (an 8.5 ton reduction from the SWT) with SLWT's design by utilizing a lighter aluminum-lithium alloy (Aluminum 2195) and by using friction stir welding in the manufacturing process. The SLWT was used on every STS mission starting with STS-91 (1998) all the way until the final shuttle flight of STS-135 (2011), with the exceptions of STS-99 (2000) and STS-107 (2003) which both used the LWT ET.
+
+### Tank Structure Table
+
+| Tank Structure | Mass Reduction from SWT (kg) | In-Game Dry Mass (kg) | First Year Flown | Last Year Flown | Total STS Missions |
+| --- | --- | --- | --- | --- | --- |
+| SWT | N/A | 33051 | 1981 | 1983 | 5 |
+| LWT | 5000 | 28051 | 1983 | 2003 | 87 | 
+| SLWT | 8500 | 24551 | 1998 | 2011 | 43 |
