@@ -46,3 +46,12 @@ While never flown, a fully white ET could have been possible using more modern m
 ### Blue SOFI
 (image)
 A blue-painted ET inspired by the livery of the Delta 2 and 3 rockets which used a unique-looking blue primer. This paint variant was never flown or officially proposed in any capacity.
+
+## Tank Structure Variants
+Over the course of the STS program, engineers were able to perfect the design of the ET, leading to significant mass savings by reducing the ET's dry mass.
+### Standard Weight Tank
+The original STS External Tank was known as the Standard Weight Tank (SWT) and was made of a high-strength aluminum-copper alloy (Aluminum 2219). This ET weighed 35 tons without propellant.
+ ### Lightweight Tank
+Engineers realized that increased performance was required for the Space Shuttle to launch the Galileo probe to begin its journey to Jupiter, and therefore mass reduction was required. By removing the anti-geyser line, eliminating portions of stringers, using an alternative milling process, and a few other minor structural changes, over 5 tons of dry mass was able to be eliminated from the ET's mass. This was the largest mass reduction in the ET's design throughout the STS program. This ET design was known as the Lightweight Tank (LWT) and it was used beginning with STS-6 (1983) for every STS mission up until STS-90 (1998).
+### Super Lightweight Tank
+An additional performance increase was required to meet mission demands for assembling the International Space Station. This led to the development of the last iteration of the ET, the Super Lightweight Tank (SLWT). Approximately 3.5 tons was able to be eliminated from the ET with SLWT's design by utilizing a lighter aluminum-lithium alloy (Aluminum 2195) and by using friction stir welding in the manufacturing process. The SLWT was used on every STS mission starting with STS-91 (1998) all the way until the final shuttle flight of STS-135 (2011), with the exceptions of STS-99 (2000) and STS-107 (2003) which both used the LWT ET.
