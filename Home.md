@@ -26,7 +26,7 @@ While STS and SDLV are frequently (and justifiably) criticized for many regards,
 ### A Note on Rocket Names
 Sticking to the tradition of other well-known KSP mods such as Bluedog Design Bureau and Tantares, the rockets and parts that ORANGES features use fictional, “kerbalized” names instead of their real-world names (like Olympus instead of Shuttle External Tank, Remus for Ares I, or Zeus for DIRECT/Jupiter).  
 
-This might be confusing to people trying to recreate real-world rockets, but luckily ORANGES not only includes the real-word names in the tags of each part (meaning parts can be searched for in the VAB using their real-world names), but ORANGES also includes an optional patch in IRANGES extras to make ORANGES parts show up in the VAB with their real-world names.
+This might be confusing to people trying to recreate real-world rockets, but luckily ORANGES not only includes the real-word names in the tags of each part (meaning parts can be searched for in the VAB using their real-world names), but ORANGES also includes an optional patch in ORANGES extras to make ORANGES parts show up in the VAB with their real-world names.
 
 ## Space Transportation System (Shuttle)
 
