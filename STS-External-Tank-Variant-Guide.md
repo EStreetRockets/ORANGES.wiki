@@ -42,7 +42,7 @@ One discrepancy that can be clearly noticed by looking at pictures of different 
 This is an example of a typical ET later in the STS program, with lighter, fresher SOFI and later STS greebling.
 
 ### Weathered SOFI
-![front_ET STS90_1](https://github.com/EStreetRockets/ORANGES/assets/4949484/f92bf635-2a34-4070-bcd2-2a6c3e73bd7e)
+![front_ET STS 6_1](https://github.com/EStreetRockets/ORANGES/assets/4949484/dff96289-962e-42cb-a789-f552e7dcc515)
 
 This is an example of a typical ET more earlier in the STS program, with darker, more weathered SOFI and early STS greebling.
 
