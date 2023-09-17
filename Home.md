@@ -18,7 +18,7 @@ After the Columbia Disaster, the rationale behind SDLVs changed. While many prev
 
 While STS and SDLV are frequently (and justifiably) criticized for many regards, particularly their cost and the political reasons behind their origins, both STS and its derivatives have still provided vast benefits to the space program and humanity. STS allowed NASA to keep a human presence in space for decades, even after the abrupt end of the Apollo program and a vastly reduced budget. STS also allowed for invaluable research to be continually conducted, from either the shuttle itself or from the International Space Station, which owes its existence to STS. This research has led to breakthroughs in technological development, medical science, climate science, and the overall benefit of humankind. The development and research that went into the proposals of SDLVs have been beneficial as well. While most of the SDLV proposed never ended up flying, these proposals built on one another to eventually become the basis of SLS, the rocket that will support humanity's return to the Moon. STS and studies on SDLV have also provided invaluable data and experience that has been a foundation for future reusable spacecraft. 
 
-(image)
+![front_Shuttle C_3](https://github.com/EStreetRockets/ORANGES/assets/4949484/f4cf06d2-d407-4269-bb5e-bc5957591575)
 
 ### About the Mod
 (text)
