@@ -9,7 +9,7 @@ STS-1 and STS-2 were the first two flights of the Space Shuttle program, and the
 
 ### STS-3 (1982)
 (image)
-STS-3, the third shuttle flight, was the first orange shuttle ET, with none of the white paint of its predecessors. This ET had a fully orange tank with a fully-orange raceway, fully orange decoupler, and a white nose cone and cable tray. Unlike most ET variants, STS-3 did not use a cork-based SLA, giving it a fully orange appearance. 
+STS-3, the third shuttle flight, was the first orange shuttle ET, with none of the white paint of its predecessors. This ET had a fully orange tank with a fully-orange raceway, a fully orange decoupler, and a white nose cone. Unlike most ET variants, STS-3 did not use a cork-based SLA, giving it a fully orange appearance. 
 
 ### STS-4, STS-5, STS-7 (1981-1982)
 (image)
