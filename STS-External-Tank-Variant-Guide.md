@@ -4,7 +4,7 @@ The Space Shuttle's External Tank (ET) is one of the most iconic fuel tanks in t
 ## Variants
 
 ### STS-1 - STS-2 (1981)
-![front_ET STS1_4](https://github.com/EStreetRockets/ORANGES/assets/4949484/7f06ec6e-a946-4ecd-ae34-bf029eadf7c1)
+![front_ET STS1_4](https://github.com/EStreetRockets/ORANGES/assets/4949484/1f6c99fa-d1e9-4894-b67b-903bd6eb4515)
 STS-1 and STS-2 were the first two flights of the Space Shuttle program, and their ETs were also some of the most distinct in appearance, as they were painted white (or off-white at least). The reason why the first two ET were painted white was because at the time of STS-1 and STS-2, some engineers at Marshall Space Flight Center were concerned that extended exposure to UV rays from the Sun could damage the foam, which could potentially reduce effectiveness and even pose a threat to the crew aboard the shuttle. Additionally, the white paint was better at reflecting heat, and therefore decreased the boiloff of the cryogenic liquid hydrogen propellant. At the time of the launch of these first two flights, the long-term testing that was be being conducted was not complete, so to be on the safe size the first two ET were coated in a white latex paint to protect the tanks from the Sun. Because of the bright orange color of the SOFI beneath the paint, the white paint did not fully make the ETs white with that orange color bleeding through slightly beneath the paint. As a result, the STS-1 and STS-2 ETs ended up being an off-white, cream/tan color rather than an actual white. After these first two STS missions, it was determined that the white latex paint was not necessary, and was omitted in subsequent shuttle flights as it saved mass due to the paint weighing approximately 600 pounds. 
 
 ### STS-3 (1982)
