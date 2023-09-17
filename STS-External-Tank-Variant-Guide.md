@@ -60,6 +60,6 @@ An additional performance increase was required to meet mission demands for asse
 
 | Tank Structure | Mass Reduction from SWT (kg) | In-Game Dry Mass (kg) | First Year Flown | Last Year Flown | Total STS Missions |
 | --- | --- | --- | --- | --- | --- |
-| SWT | N/A | 33051 | 1981 | 1983 | 5 |
-| LWT | 5000 | 28051 | 1983 | 2003 | 87 | 
-| SLWT | 8500 | 24551 | 1998 | 2011 | 43 |
+| SWT | N/A | 33251 | 1981 | 1983 | 5 |
+| LWT | 5000 | 28251 | 1983 | 2003 | 87 | 
+| SLWT | 8500 | 24751 | 1998 | 2011 | 43 |
