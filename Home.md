@@ -6,7 +6,7 @@ This wiki is a constant Work In Progress and will be continuously updated. Any i
 
 Additionally, this wiki is made by the makers of ORANGES, so please do not ask questions about this wiki to the developers of the other mods that this wiki features. Lastly, the world of Shuttles and SDLVs is an incredibly complex one, with innumerable proposals and variations. While ORANGES and this wiki try to cover the highlights of these, we are not obligated to cover every Shuttle and SDLV configuration, so we reserve the right not cover any SDLV we do not feel obliged to.
 
-(image)
+![front_Shuttle_3](https://github.com/EStreetRockets/ORANGES/assets/4949484/ce83fe5a-bf77-4760-9a51-6cb0eaea89dc)
 
 ### History of the Space Shuttle and SDLV
 
