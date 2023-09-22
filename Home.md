@@ -21,7 +21,13 @@ While STS and SDLV are frequently (and justifiably) criticized for many regards,
 ![front_Shuttle C_3](https://github.com/EStreetRockets/ORANGES/assets/4949484/f4cf06d2-d407-4269-bb5e-bc5957591575)
 
 ### About the Mod
-(text)
+ORANGES is a mod created by EStreetRockets and Invaderchaos designed to not only recreate the iconic Space Shuttle External Tank, but also create a foundation of specific and generic ET-derived part sets that would allow users to create a wide range of Shuttle-Derived Lift Vehicles in a restockalike/stockalike style. This mod also serves as a spiritual successor to Benjee10’s similar reDIRECT mod, which served as a big inspiration for this mod’s existence. As reDIRECT is no longer maintained, our goal was to not only recreate the reDIRECT part-set in a similar style to mods like Bluedog Design Bureau, Shuttle Orbiter Construction Kit, and Photon Corp with added modularity in paint, length, and mesh variants, but to also go beyond reDIRECT’s part base to allow even more Shuttle-Derived Lift Vehicles and Shuttle-Derived Vehicles to be recreated. 
+
+ORANGES’ parts are designed at roughly 62.5% scale of their real-world counterparts and uses stock part diameters along with diameters from Making History, BDB, and Photon Corp, such as 1.875m, 2.25m, 2.5m, 3.125m, 4.25m, 5m, 6.25m, and more to maximize compatibility with stock parts and other mods. ORANGES is balanced at roughly 2.5x scale (like many other similar mods) and we recommend using a rescale mod for the stock system or KSRSS Reborn for the best gameplay experience. 
+
+We strongly recommend using ORANGES with Rocket Motor Menagerie (which adds RS-25 and other engines essential to this mod), Photon Corp (which adds the RSRMs, the Space Shuttle’s solid boosters), Shuttle Orbiter Construction Kit (which adds the Space Shuttle), Artemis Construction Kit (which adds Orion, SLS, and a Lockheed Martin Orion-derived Lunar Lander), and Bluedog Design Bureau (which adds engines and upper stages useful to this mod).
+
+C
 
 ### A Note on Rocket Names
 Sticking to the tradition of other well-known KSP mods such as Bluedog Design Bureau and Tantares, the rockets and parts that ORANGES features use fictional, “kerbalized” names instead of their real-world names (like Mandarin Marietta instead of Martin Marietta, Olympus instead of Shuttle External Tank, Remus for Ares I, or Zeus for DIRECT/Jupiter).  
