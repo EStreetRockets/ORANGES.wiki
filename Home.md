@@ -27,8 +27,6 @@ ORANGES’ parts are designed at roughly 62.5% scale of their real-world counter
 
 We strongly recommend using ORANGES with Rocket Motor Menagerie (which adds RS-25 and other engines essential to this mod), Photon Corp (which adds the RSRMs, the Space Shuttle’s solid boosters), Shuttle Orbiter Construction Kit (which adds the Space Shuttle), Artemis Construction Kit (which adds Orion, SLS, and a Lockheed Martin Orion-derived Lunar Lander), and Bluedog Design Bureau (which adds engines and upper stages useful to this mod).
 
-C
-
 ### A Note on Rocket Names
 Sticking to the tradition of other well-known KSP mods such as Bluedog Design Bureau and Tantares, the rockets and parts that ORANGES features use fictional, “kerbalized” names instead of their real-world names (like Mandarin Marietta instead of Martin Marietta, Olympus instead of Shuttle External Tank, Remus for Ares I, or Zeus for DIRECT/Jupiter).  
 
